@@ -1,0 +1,97 @@
+version: '3.8'
+
+services:
+  # =========================================================================
+  # 1. MongoDB - NoSQL Clinical Metadata & Triage Store
+  # =========================================================================
+  mongodb:
+    image: mongo:7.0
+    container_name: medray_mongodb
+    restart: always
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: medray_analytics
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - medray-network
+
+  # =========================================================================
+  # 2. Hadoop NameNode - Distributed File System Master
+  # =========================================================================
+  namenode:
+    image: bde2020/hadoop-namenode:2.0.0-hadoop3.2.1-java8
+    container_name: medray_namenode
+    restart: always
+    ports:
+      - "9870:9870"
+      - "9000:9000"
+    environment:
+      - CLUSTER_NAME=medray_cluster
+      - CORE_CONF_fs_defaultFS=hdfs://namenode:9000
+      - HDFS_CONF_dfs_webhdfs_enabled=true
+      - HDFS_CONF_dfs_permissions_enabled=false
+    volumes:
+      - hadoop_namenode:/hadoop/dfs/name
+    networks:
+      - medray-network
+
+  # =========================================================================
+  # 3. Hadoop DataNode - Distributed File Storage Worker
+  # =========================================================================
+  datanode:
+    image: bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8
+    container_name: medray_datanode
+    restart: always
+    ports:
+      - "9864:9864"
+    environment:
+      - CORE_CONF_fs_defaultFS=hdfs://namenode:9000
+      - HDFS_CONF_dfs_webhdfs_enabled=true
+      - HDFS_CONF_dfs_permissions_enabled=false
+    volumes:
+      - hadoop_datanode:/hadoop/dfs/data
+    networks:
+      - medray-network
+    depends_on:
+      - namenode
+
+  # =========================================================================
+  # 4. Optional Streaming Stack (Real-Time Triage Demonstration)
+  # Run with: docker-compose --profile streaming up -d
+  # =========================================================================
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.5.0
+    container_name: medray_zookeeper
+    profiles: ["streaming"]
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+    networks:
+      - medray-network
+
+  kafka:
+    image: confluentinc/cp-kafka:7.5.0
+    container_name: medray_kafka
+    profiles: ["streaming"]
+    ports:
+      - "9092:9092"
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+    depends_on:
+      - zookeeper
+    networks:
+      - medray-network
+
+volumes:
+  mongo_data:
+  hadoop_namenode:
+  hadoop_datanode:
+
+networks:
+  medray-network:
+    driver: bridge

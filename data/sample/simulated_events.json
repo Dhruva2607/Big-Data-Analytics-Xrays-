@@ -1,0 +1,172 @@
+[
+  {
+    "scan_id": "SCAN_20261212125041_001",
+    "patient_id": "EMERG_2984",
+    "age": 37,
+    "gender": "F",
+    "view_position": "AP",
+    "findings": [
+      "No Finding"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.435402Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_002",
+    "patient_id": "EMERG_4164",
+    "age": 79,
+    "gender": "M",
+    "view_position": "AP",
+    "findings": [
+      "Hernia"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_003",
+    "patient_id": "EMERG_4709",
+    "age": 51,
+    "gender": "F",
+    "view_position": "AP",
+    "findings": [
+      "No Finding"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_004",
+    "patient_id": "EMERG_2887",
+    "age": 61,
+    "gender": "M",
+    "view_position": "AP",
+    "findings": [
+      "Effusion"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_005",
+    "patient_id": "EMERG_6576",
+    "age": 45,
+    "gender": "M",
+    "view_position": "PA",
+    "findings": [
+      "Edema",
+      "Pneumonia"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_006",
+    "patient_id": "EMERG_9518",
+    "age": 72,
+    "gender": "F",
+    "view_position": "PA",
+    "findings": [
+      "Fibrosis",
+      "Nodule"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_007",
+    "patient_id": "EMERG_9917",
+    "age": 67,
+    "gender": "F",
+    "view_position": "AP",
+    "findings": [
+      "Effusion"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_008",
+    "patient_id": "EMERG_7648",
+    "age": 69,
+    "gender": "M",
+    "view_position": "AP",
+    "findings": [
+      "Pneumonia"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_009",
+    "patient_id": "EMERG_3207",
+    "age": 60,
+    "gender": "F",
+    "view_position": "AP",
+    "findings": [
+      "Hernia",
+      "Pleural_Thickening"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_010",
+    "patient_id": "EMERG_8414",
+    "age": 43,
+    "gender": "F",
+    "view_position": "AP",
+    "findings": [
+      "Pneumonia"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_011",
+    "patient_id": "EMERG_5660",
+    "age": 67,
+    "gender": "M",
+    "view_position": "AP",
+    "findings": [
+      "Fibrosis",
+      "Effusion"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_012",
+    "patient_id": "EMERG_7211",
+    "age": 59,
+    "gender": "F",
+    "view_position": "AP",
+    "findings": [
+      "Pneumonia"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_013",
+    "patient_id": "EMERG_4871",
+    "age": 81,
+    "gender": "M",
+    "view_position": "PA",
+    "findings": [
+      "Effusion"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_014",
+    "patient_id": "EMERG_1255",
+    "age": 21,
+    "gender": "F",
+    "view_position": "AP",
+    "findings": [
+      "Hernia"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  },
+  {
+    "scan_id": "SCAN_20261212125041_015",
+    "patient_id": "EMERG_7019",
+    "age": 70,
+    "gender": "M",
+    "view_position": "PA",
+    "findings": [
+      "Pleural_Thickening",
+      "Pneumothorax"
+    ],
+    "emitted_at": "2026-12-12T07:20:41.437917Z"
+  }
+]

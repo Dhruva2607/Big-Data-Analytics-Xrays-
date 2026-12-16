@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Data Files & Large Images
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.parquet
+data/processed/*.csv
+!data/processed/.gitkeep
+data/hdfs_simulation/
+
+# Outputs
+outputs/charts/*.png
+outputs/spark_results/*.csv
+architecture/*.png
+
+# Streamlit & Jupyter
+.streamlit/
+.ipynb_checkpoints
+
+# Environment & Secrets
+.env
+.env.local
+
+# OS Specific
+.DS_Store
+Thumbs.db
