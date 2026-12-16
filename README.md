@@ -1,4 +1,4 @@
-# 🩻 MedRayAnalytics: Big Data Analytics for Medical X-Ray Imaging
+#  MedRayAnalytics: Big Data Analytics for Medical X-Ray Imaging
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Apache Spark](https://img.shields.io/badge/Apache%20Spark-3.5-orange.svg)](https://spark.apache.org/)
